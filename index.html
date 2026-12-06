@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Little Place Called You ♡</title>
+<meta name="theme-color" content="#ffd9e3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Pacifico&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+<div id="fx" aria-hidden="true"></div>
+
+<!-- 2. OPENING SCREEN -->
+<section id="intro">
+  <div class="cloud c1"></div><div class="cloud c2"></div>
+  <div class="intro-inner">
+    <h1 class="script-big">Some people enter your life unexpectedly,<br>and somehow become your favourite place.</h1>
+    <p class="serif-soft">And this little corner of the internet is just for you.</p>
+    <button class="envelope" id="openBtn" aria-label="Open your little surprise">
+      <span class="env-back"></span>
+      <span class="env-paper">♡</span>
+      <span class="env-front"></span>
+      <span class="env-flap"></span>
+      <span class="seal">♥</span>
+    </button>
+    <button class="btn" id="openBtn2">Open your little surprise ♡</button>
+  </div>
+</section>
+
+<!-- Floating music player -->
+<div id="player" class="hidden">
+  <button id="playPause" aria-label="Play or pause music">❚❚</button>
+  <div class="viz" id="viz"><i></i><i></i><i></i><i></i><i></i></div>
+  <button id="muteBtn" aria-label="Mute or unmute">🔊</button>
+</div>
+
+<main id="main" class="hidden">
+
+  <!-- Home / hero (hidden heart lives here) -->
+  <section id="home" class="sec hero">
+    <span class="deco bow" style="top:12%;left:8%">🎀</span>
+    <span class="deco flower" style="top:20%;right:10%">🌸</span>
+    <h2 class="script-big">A little place called you ♡</h2>
+    <p class="serif-soft">You became my safe place, my comfort and my unexpected little home.</p>
+    <button class="secret-heart" id="secretHeart" aria-label="A tiny hidden heart">♡</button>
+    <a href="#letter" class="scroll-hint">scroll gently ↓</a>
+  </section>
+
+  <!-- 4. THE MAIN LETTER -->
+  <section id="letter" class="sec">
+    <h2 class="sec-title">Why you?</h2>
+    <article class="paper" id="typeLetter">
+      <p>Dear Manku,</p>
+      <p>Happy Letters Day</p>
+      <p>Do you know what's funny?</p>
+      <p>Whenever you ask me why I chose you, I never really know how to explain it in one sentence.</p>
+      <p>But if I had to, I'd say it's because of the way you make me feel.</p>
+      <p>It's your maturity. The way you handle things. The way you guide me without making me feel small. The way I somehow feel safe around you.</p>
+      <p>It's how you've become my comfort in just these few months.</p>
+      <p>You became my safe place, my little home away from everything.</p>
+      <p>And every time you call me 'beta', there's this strange feeling of reassurance that I cannot explain.</p>
+      <p>It's like, for a moment, everything feels okay.</p>
+      <p>I don't think you realise how much those little things mean to me.</p>
+      <div class="end-heart" id="endHeart">♥</div>
+    </article>
+  </section>
+
+  <!-- 5. LITTLE THINGS -->
+  <section id="cherish" class="sec">
+    <h2 class="sec-title">Little things about you that mean everything to me ♡</h2>
+    <p class="hint">tap each note to open it</p>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <!-- 6. MEMORY LANE -->
+  <section id="memories" class="sec">
+    <h2 class="sec-title">Our little world, captured in moments ♡</h2>
+    <p class="hint">photos &amp; little videos · tap to open</p>
+    <div class="scrap" id="gallery"></div>
+  </section>
+
+  <!-- 7. THINGS YOU DON'T KNOW I NOTICE -->
+  <section id="notice" class="sec">
+    <h2 class="sec-title">Things you probably don't realise I notice about you ♡</h2>
+    <div class="notes" id="notes"></div>
+  </section>
+
+  <!-- 8. KEEP A MOMENT FOREVER -->
+  <section id="forever" class="sec forever">
+    <div class="forever-bg" id="foreverBg"></div>
+    <div class="forever-text">
+      <p>If I could keep certain moments on repeat, they would probably be the ones where you held my hand, guided me through a crowd, smiled at me, or simply existed beside me.</p>
+      <p>Nothing extraordinary.</p>
+      <p class="big">Just you.</p>
+      <p class="big">Just us.</p>
+      <p>And moments I know I'll cherish forever.</p>
+    </div>
+  </section>
+
+  <!-- 9. FINAL LETTER -->
+  <section id="final" class="sec">
+    <h2 class="sec-title">One last little letter ♡</h2>
+    <p class="hint" id="envHint">tap the envelope</p>
+    <div class="big-env" id="bigEnv" role="button" tabindex="0" aria-label="Open the final letter">
+      <div class="be-back"></div>
+      <div class="be-letter">
+        <p>Whenever you ask me why I chose you, here's my answer.</p>
+        <p>I chose you because of how safe I feel around you.</p>
+        <p>Because of your maturity, your little gestures, your smile, your way of looking after me.</p>
+        <p>Because even in a few months, you've managed to become someone whose presence makes things feel lighter.</p>
+        <p>I don't know what tomorrow holds, and I don't want to put labels on everything we have.</p>
+        <p>But I do know that these moments are precious to me.</p>
+        <p>Thank you for being my comfort, my safe place, and my unexpected little home.</p>
+        <p>And if there's one thing I want you to know, it's this:</p>
+        <p>I'll cherish the little things about you, even the ones you probably don't realise I notice.</p>
+        <p class="sign">With all the affection I struggle to put into words,<br><b>Someone who will always love you ♡</b></p>
+      </div>
+      <div class="be-front"></div>
+      <div class="be-flap"></div>
+      <div class="be-seal">♥</div>
+    </div>
+  </section>
+
+  <!-- 11. FINAL SCREEN -->
+  <section id="ending" class="sec ending">
+    <span class="deco flower" style="top:10%;left:12%">🌷</span>
+    <span class="deco flower" style="bottom:14%;right:10%">🌸</span>
+    <p class="script-big">Some moments don't need promises.<br>They just deserve to be remembered.</p>
+    <p class="serif-big">Thank you for being my favourite unexpected chapter.</p>
+    <p class="script-big gold">A little place called you. Always. ♡</p>
+    <button class="btn" id="again">Read this little letter again ♡</button>
+  </section>
+</main>
+
+<!-- Lightbox (photos + videos) -->
+<div id="lightbox" class="hidden" role="dialog" aria-modal="true">
+  <button id="lbClose" aria-label="Close">✕</button>
+  <div id="lbBody"></div>
+  <p id="lbCap"></p>
+</div>
+
+<div id="burstLayer"></div>
+<div id="toast" class="hidden"><p>You asked me why you.<br>I hope this little world answers that question. ♡</p><button class="btn small" id="toastClose">♡</button></div>
+
+<script src="script.js"></script>
+</body>
+</html>
